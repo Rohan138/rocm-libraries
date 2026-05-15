@@ -44,6 +44,7 @@ namespace rocisa
         Int32,
         BFloat16,
         Int8,
+        Int4,
         Int64,
         XFloat32,
         Float8_fnuz,
@@ -79,6 +80,8 @@ namespace rocisa
         case DataType::BFloat16:
             return 2;
         case DataType::Int8:
+            return 1;
+        case DataType::Int4:
             return 1;
         case DataType::Int64:
             return 8;
@@ -127,6 +130,8 @@ namespace rocisa
             return "BFloat16";
         case DataType::Int8:
             return "Int8";
+        case DataType::Int4:
+            return "Int4";
         case DataType::Int64:
             return "Int64";
         case DataType::XFloat32:
